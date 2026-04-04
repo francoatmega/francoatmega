@@ -35,6 +35,7 @@ As someone wise once imparted, I offer this guidance: "Stay hungry, stay foolish
 
 - https://www.linkedin.com/in/jardelmatias
 - https://francoatmega.io
+- https://www.upwork.com/freelancers/jardelmatias
 
 <!---
 

@@ -33,8 +33,8 @@ As someone wise once imparted, I offer this guidance: "Stay hungry, stay foolish
 
 ### 🌎 Where find me?
 
-- https://www.linkedin.com/in/jardelmatias
 - https://francoatmega.io
+- https://www.linkedin.com/in/jardelmatias
 - https://www.upwork.com/freelancers/jardelmatias
 
 <!---

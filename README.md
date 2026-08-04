@@ -12,11 +12,6 @@ I'm a dedicated and passionate software engineer, specializing in backend develo
 
 - **Hack In Cariri:** One of creator's of [Hack In Cariri](https://github.com/hackincariri) event, fostering a vibrant cybersecurity community.
 
-### 🔍 My discovered CVEs
-
-- **CVE-2024-22363**
-- **CVE-2024-XXXX6:** Waiting public disclosure.
-
 ### 📖 My blog
 
 Explore my thoughts and insights on various topics in technology and beyond on my [Medium](https://medium.com/@francoatmega).

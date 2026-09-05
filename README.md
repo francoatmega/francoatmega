@@ -14,7 +14,7 @@ I'm a dedicated and passionate software engineer, specializing in backend develo
 
 ### 📖 My blog
 
-Explore my thoughts and insights on various topics in technology and beyond on my [Medium](https://medium.com/@francoatmega).
+Explore my thoughts and insights on various topics in technology and beyond on my [Medium](https://medium.com/@jardelmatias).
 
 <!---
 

@@ -12,6 +12,8 @@ I'm a dedicated and passionate software engineer, specializing in backend develo
 
 - **Hack In Cariri:** One of creator's of [Hack In Cariri](https://github.com/hackincariri) event, fostering a vibrant cybersecurity community.
 
+- **Chairminus:** Creator of [Chairminus](https://github.com/francoatmega/chairminus), an open-source desktop database client for macOS and Windows supporting PostgreSQL, MySQL, MariaDB, SQLite, MongoDB, Redis, Elasticsearch, OpenSearch and Neo4j.
+
 ### 📖 My blog
 
 Explore my thoughts and insights on various topics in technology and beyond on my [Medium](https://medium.com/@jardelmatias).
